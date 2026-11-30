@@ -67,9 +67,9 @@
 - Gemini ^ Tomatoe, CODEX, Comet
 - Opens ^ Tomatoe, CODEX, Comet
 - Claus ^ Tomatoe, CODEX, Comet
-- Shenzuan ^ Waixing, Monace, EPiLEPSiA, Rave
-- Feeling ^ Anega, EXPERSIMEN, Monace, Segoe, Sperm
-- Energetic ^ Anega, DOPE, Monace, Wonders, 24bitdo
+- Shenzuan ^ Waixing, Monaco, EPiLEPSiA, Rave
+- Feeling ^ Anega, EXPERSIMEN, Monaco, Segoe, Sperm
+- Energetic ^ Anega, DOPE, Monaco, Wonders, 24bitdo
 - ad ^ Graphene, Trumpton, Cracktro.io, EPiLEPSiA, Bookyman
 - MrCreative ^ Cryonic, Nagual, Discret, Trumpton
 - Sodium ^ Graphene, SunBoy, EPiLEPSiA, Bless
@@ -90,7 +90,7 @@
 - Yu Nam-Kyu ^ Bianance, North Pole, SESO
 - Pmoeksu (Isozaki Nobukazu) ^ WinRipper, Wonders, Rave, Acuola, Waixing
 - Thex (Ryan Fisher) ^ Wax, Anega, DISTORSION, Bianance
-- Hapao (*Hwang* Feng Luoyang) ^ Sunboy, Waixing, Atmosphere, Geobrothers, Monace, Navigator, SAMM, SDEV, Bianance
+- Hapao (*Hwang* Feng Luoyang) ^ Sunboy, Waixing, Atmosphere, Geobrothers, Monaco, Navigator, SAMM, SDEV, Bianance
 - Isósceles (Sergio Carballal) ^ North Pole, SunBoy, Rawheads, Graphene, Faroldox
 - Kath ^ Atmosphere, Graphene, Shenanigans, Termostate, Wax, DISTORSION
 - Cniri ^ Blue and Red Roses, Cracktro.io, Bianance
@@ -131,7 +131,7 @@
 - MACOCZ ^ RetroApple, 24bitdo, Zsanz, Surreal
 - andrio ^ 24bitdo, Pron, Zsanz, Surreal
 - stepmono ^ Unique Rhythms, Zsanz, Surreal, ZERO-X
-- AE56 ^ Hirokai, Highwatch, Surreal, North Pole
+- AE56 ^ Hirokai, Surreal, North Pole
 - SlyAgent ^ Discret, Crisis, Imagine, Intent, Ababol
 - Simion ^ Parasocials, ZERO-X, Ababol
 - Calo ^ Parasocials, Farfion, Blue and Red Roses
@@ -146,7 +146,7 @@
 - TOXIC ^ Cianuro, A.D.H.D, Parasocials, ZERO-X
 - Mantis ^ Cianuro, Parasocials
 - Akai ^ Cianuro, Farfion
-- Crybaby ^ Cianuro
+- Crybaby ^ Cianuro, North Pole
 - Crest ^ Cianuro, Farfion
 - Serum ^ Cianuro, Ababol, SunBoy
 - Hexodus ^ Parasocials, Farfion
@@ -154,5 +154,48 @@
 - SUPERTakusu ^ Waixing, Cianuro, SunBoy
 - Joe Bell ^ Cianuro, ZERO-X, Farfion, A.D.H.D, Parasocials
 - Lataffa ^ Cianuro, SunBoy, Bookyman
-- Pride ^ Bookyman
+- Pride ^ Bookyman, Acuola, ZERO-X
 - Dengetta ^ Cianuro, Ababol, SunBoy, Bookyman
+- The Shining ^ Catastrope, Bookyman, Rave, Waixing
+- Monoauto ^ Rave, Catastrope, ZERO-X, Farfion, Bookyman, Waixing
+- LM ^ Tomatoe, CODEX, Comet
+- Jaxy ^ SunBoy, Cianuro, DreamShane, DOPE
+- Ganondorf ^ SunBoy, Cianuro, Checkbox, Parasocials
+- Quake ^ Parasocials, Farfion, North Pole, Acuola
+- Brooklyn ^ Bianance, Outdate, Acuola, Bless, Rave
+- Egghell ^ DreamShane, Bless, Rawheads
+- Kaizo ^ SunBoy, The Deprecated Ones, Bless, Rave
+- Skyborne ^ Catastrope
+- Dagger ^ Catastrope, DreamShane, SESO 
+- Shadept ^ SDEV, SFDSFY, SENiOr
+- Emufasa ^ SDEV, SENiOr
+- Bongoliath ^ Bless, Catastrope
+- Proclastinator ^ A.D.H.D, Rawheads, Catastrope
+- Cowmen ^ A.D.H.D, Rawheads, T.D.A.H
+- Forsaken ^ Catastrope, Rawheads, RetroApple, A.D.H.D
+- Asseto ^ Graphene, Acuola
+- Parascyte ^ A.D.H.D, Cracktro.io
+- Scentic ^ A.D.H.D, Cracktro.io
+- TRAiNERSHiFT ^ Graphene, SunBoy, DreamShane, Catastrope, Rave
+- Kosmonao ^ Rave, SENiOr
+- The Knowledge ^ Rave, DISTORSION, Catastrope
+- sourwater ^ A.D.H.D, DISTORSION, Rawheads
+- FREEFIRERAT ^ A.D.H.D, Weirdos, Rawheads
+- Cocktail ^ A.D.H.D, T.D.A.H, Rawheads
+- Milk Dice ^ A.D.H.D, T.D.A.H, Weirdos
+- Beezenees ^ GameGarden, SENiOr
+- Yakar ^ ZERO-X, SENiOr
+- Paladino ^ Parasocials
+- Boohooligan ^ Hirokai, SunBoy
+- Monkiwi ^ Hirokai, SENiOr
+- SLAJERK ^ A.D.H.D, T.D.A.H
+- witchy ^ SENiOr
+- Pigloo ^ DISTORSION, GameGarden, SENiOr
+- Pomelo ^ Ababol, SiLENT HELL
+- Cainec ^ AUS
+- Epsilon ^ AUS, SiLENT HELL
+- Omnicron ^ SiLENT HELL
+- Thetarous ^ SiLENT HELL, Weirdos, North Pole
+- Iota ^
+- Kappa ^
+- Gamma ^

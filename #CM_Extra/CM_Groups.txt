@@ -18,7 +18,7 @@
 - A.D.H.D
 - T.D.A.H
 - Bless
-- Monace
+- Monaco
 - DISTORSION
 - GameGarden
 - Anega
@@ -83,3 +83,6 @@
 - ZERO-X
 - Parasocials
 - Cianuro / Cyanide
+- Catastrope
+- SiLENT HELL
+- AUS
