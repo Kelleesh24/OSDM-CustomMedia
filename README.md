@@ -71,6 +71,7 @@ This part is self explanatory. I wanna give credits to these people for their co
 - Peace / Testaware : Inspiration, Program binaries.
 - Icarus / Paradox : Inspiration. You made me a demolover :)
 - And other guys and groups that would be listed on a text file in the extras folder.
+- NEW WEBSiTE FORUM LAUNCED :  https://nltforum.xo.je OLDSKOOL DEMO MAKER REMAKES LOADS MORE !!!!!
 ## End
 Last updated: Jun 9th 2026
 Programmed update: Jun 29th 2026 max.
